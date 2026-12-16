@@ -1,6 +1,6 @@
 {
   "name": "@kinde-oss/kinde-remix-sdk",
-  "version": "2.1.4",
+  "version": "2.1.5",
   "description": "",
   "main": "dist/cjs/index.js",
   "module": "dist/index.js",
